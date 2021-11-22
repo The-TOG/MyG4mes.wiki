@@ -1,4 +1,4 @@
-_Not to be confused with [MARS](https://github.com/The-TOG/MyG4mes/wiki/MARS)._
+_` `Not to be confused with [MARS](https://github.com/The-TOG/MyG4mes/wiki/MARS)._
 
 **Stub**
 
