@@ -1,3 +1,5 @@
+_Not to be confused with [MBAS](https://github.com/The-TOG/MyG4mes/wiki/MBAS)._
+
 **M**yG4mes **A**ge **R**ating **S**ystem (**MARS**) is the age rating system for all MyG4mes content. If a game is rated over MARS 7, age confirmation is required to proceed to the game. There are 5 ratings:
 * MARS 0 (suitable for everyone, green)
 * MARS 7 (not suitable for pre-school children, sky blue)
