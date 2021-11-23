@@ -1,4 +1,4 @@
-A block is an action by the TOG and the MyG4mes moderation team that prevents a user from using the MyG4mes World or sharing games, either if they agree to or do not agree to the Community Guidelines and Terms of Use.
+A block is an action by the TOG and/or the MyG4mes moderation team that prevents a user from using the MyG4mes World or sharing games, either if they agree to or do not agree to the Community Guidelines and Terms of Use.
 
 A member of the TOG or moderation team cannot be blocked from accessing MyG4mes' online services.
 
