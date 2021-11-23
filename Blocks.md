@@ -10,7 +10,7 @@ If they want to come back, they can appeal at [the MBAS (MyG4mes Block Appeal Sy
 An automated bot that is not in the TOG, but the moderation team, automates blocks when a child or teenager under 18 plays a game that is [refused classification](/The-TOG/MyG4mes/wiki/MARS#mars-rc-refused-classification). It checks every half second.
 
 ## Policy on (un)blocks
-### BLocks
+### Blocks
 #### When to keep a user unblocked?
 * when they have no bad behaviour before,
 * they are in the TOG and/or moderation team,
