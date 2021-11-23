@@ -3,3 +3,6 @@ A block is an action by the TOG and/or the MyG4mes moderation team that prevents
 A member of the TOG or moderation team cannot be blocked from accessing MyG4mes' online services.
 
 If they want to come back, they can appeal at [the MBAS (MyG4mes Block Appeal System)](/The-TOG/MyG4mes/wiki/MBAS). They can also email Tyler887 at tylermageeshields@gmail.com. Only the requester, TOG members, and the moderation team can see an appeal request.
+
+## Automation
+An automated bot that is not in the TOG, but the moderation team, automates blocks when an under 18 plays a game that is [refused classification](/The-TOG/MyG4mes/wiki/MARS#mars-rc-refused-classification). It checks every half second.
