@@ -49,6 +49,6 @@ This shows up on games that have **not** got assigned a final MARS rating. It ma
 
 You need to place the rating on your trailer or ad. This is to let a child's parent know if the game is suitable for them.
 
-## Auto-Ban
+## Auto-Block
 
-When a child or teenager under 18 attempts to play an RC rated game, he or she is automaticlly banned from sharing and playing games around the world. If a child or teenager wants to appeal, they must tell their parent to email Tyler (the founder of all TOG games).
+When a child or teenager under 18 attempts to play an RC rated game, he or she is automatically blocked from sharing and playing games around the world. If a child or teenager wants to appeal, they must tell their parent to email Tyler (the founder of all TOG games).
