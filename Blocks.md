@@ -4,6 +4,11 @@ A member of the TOG or moderation team cannot be blocked from accessing MyG4mes'
 
 If they want to come back, they can appeal at [the MBAS (MyG4mes Block Appeal System)](/The-TOG/MyG4mes/wiki/MBAS). They can also email Tyler887 at tylermageeshields@gmail.com. Only the requester, TOG members, and the moderation team can see an appeal request.
 
+## Unblocks
+A user can be unblocked by using the MBAS or by emailing the email mentioned above. They need to provide:
+* why they were blocked, and
+* a message telling the TOG they are sorry.
+
 ## Automation
 ` `_See also: [MARS § Auto-Block](/The-TOG/MyG4mes/wiki/MARS#Auto-Block)_
 
