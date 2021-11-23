@@ -2,7 +2,7 @@ A block, sometimes known as a ban, is an action by the TOG and/or the MyG4mes mo
 
 A member of the TOG or moderation team cannot be blocked from accessing MyG4mes' online services.
 
-If they want to come back, they can appeal at [the MBAS (MyG4mes Block Appeal System)](/The-TOG/MyG4mes/wiki/MBAS). They can also email Tyler887 at tylermageeshields@gmail.com. Only the requester, TOG members, and the moderation team can see an appeal request.
+If they want to come back, they can appeal at [the MBAS (MyG4mes Block Appeal System)](/The-TOG/MyG4mes/wiki/MBAS). They can also email Tyler887 at tylermageeshields@gmail.com. Only the requester, TOG members, and the moderation team can see an appeal request on MBAS.
 
 ## Unblocks
 A user can be unblocked by using the MBAS or by emailing the email mentioned above. They need to provide:
