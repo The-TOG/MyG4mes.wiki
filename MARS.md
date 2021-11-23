@@ -51,4 +51,4 @@ You need to place the rating on your trailer or ad. This is to let a child's par
 
 ## Auto-Block
 
-When a child or teenager under 18 attempts to play an RC rated game, he or she is automatically blocked from sharing and playing games around the world. If a child or teenager wants to appeal, they must tell their parent to email Tyler (the founder of all TOG games).
+When a child or teenager under 18 attempts to play an RC rated game, he or she is automatically [blocked](/The-TOG/MyG4mes/wiki/Blocks) from sharing and playing games around the world. If a child or teenager wants to appeal, they must tell their parent to email Tyler (the founder of all TOG games).
