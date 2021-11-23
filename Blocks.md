@@ -8,3 +8,19 @@ If they want to come back, they can appeal at [the MBAS (MyG4mes Block Appeal Sy
 ` `_See also: [MARS § Auto-Block](/The-TOG/MyG4mes/wiki/MARS#Auto-Block)_
 
 An automated bot that is not in the TOG, but the moderation team, automates blocks when a child or teenager under 18 plays a game that is [refused classification](/The-TOG/MyG4mes/wiki/MARS#mars-rc-refused-classification). It checks every half second.
+
+## Policy on (un)blocks
+### BLocks
+#### When to keep a user unblocked?
+* when they have no bad behaviour before,
+* they are in the TOG and/or moderation team,
+* if they had or have a game on the MyG4mesMatrix and/or featured games, and/or
+* properly reports content.
+#### When to block a user?
+* when they were positively reported,
+* when they vandalise the MyG4mes Wiki after their final warning (4 or 4im),
+* when they share excessively inappropriate content, and/or
+* they break the Terms of Use.
+### Unblocks
+#### When should I not unblock a user?
+If it would cause wheel warring.
