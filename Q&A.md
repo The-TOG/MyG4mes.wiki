@@ -1,6 +1,6 @@
 ## Script
 ### Q: Which language does MyG4mes run on?
-**A:** MyG4mes runs using JavaScript. It will \*convert\* all your code with the wires into this language. **The games do not work without converting the Script-O connections into a particular language.** For example, *creating* a moving person would take these steps using the JS language:
+**A:** MyG4mes is written using Python, but the games run in JavaScript (Java or JS for short). It will \*convert\* all your code with the wires into this language. **The games do not work without converting the Script-O connections into a particular language.** For example, *creating* a moving person would take these steps using the JS language:
 ```javascript
 // Too easy to make??
 
