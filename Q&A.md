@@ -30,7 +30,7 @@ press_key?(key=Left)
 **Note:** All games are rated using our MARS system. The process takes a while, then you will find the rating. You will be notified via email when your game is rated by the moderation team.
 
 ### Q: Am I blocked when my account is now controlled by a hacker?
-To protect your account, we block you indefinitely when a hacker logs into your account. Use the MBAS or email Tyler to verify that you are now in control, and you will be unblocked.
+**A:** To protect your account, we block you indefinitely when a hacker logs into your account. Use the MBAS or email Tyler to verify that you are now in control, and you will be unblocked.
 ## TOG
 ### Q: How can I apply to be a TOG member?
 **A:** Make sure you are a user of GitHub (and if you want to develop MyG4mes, make sure you have an account on it as well), then request to be one on the TOG GitHub profile. You will not be sent to an organisation, this is GitHub-only.
